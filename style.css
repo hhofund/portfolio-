@@ -1,0 +1,430 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Press Start 2P', cursive;
+    background: #0a0a0f;
+    color: #ffffff;
+    line-height: 1.8;
+    min-height: 100vh;
+    position: relative;
+}
+
+header {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    padding: 30px 20px;
+    border-bottom: 2px solid #333;
+}
+
+.title {
+    font-size: 2.5rem;
+    color: #00ffff;
+    text-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff, 0 0 40px #00ffff;
+    margin-bottom: 20px;
+}
+
+/* navigation */
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.nav-link {
+    color: #888;
+    text-decoration: none;
+    font-size: 0.7rem;
+    padding: 10px 20px;
+    border: 2px solid transparent;
+}
+.nav-link:hover {
+    color: #ff00ff;
+    border-color: #ff00ff;
+    background: rgba(255, 0, 255, 0.1);
+}
+
+.active {
+    color: #00ffff;
+    border-color: #00ffff;
+    background: rgba(0, 255, 255, 0.1);
+}
+
+main {
+    position: relative;
+    z-index: 10;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px 20px 60px;
+}
+
+/* home page */
+.home-card {
+    display: flex;
+    gap: 25px;
+    background: rgba(0, 0, 0, 0.6);
+    border: 2px solid #333;
+    padding: 25px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.7);
+}
+
+.home-avatar-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 130px;
+}
+
+.home-avatar {
+    width: 120px;
+    height: 120px;
+    border: 3px solid #00ffff;
+    background: #111;
+    object-fit: cover;
+}
+
+.home-stats {
+    margin-top: 8px;
+    font-size: 0.55rem;
+    padding: 4px 6px;
+    background: rgba(0, 0, 0, 0.7);
+    border: 1px solid #ff00ff;
+    color: #ff00ff;
+}
+
+.home-text h2 {
+    font-size: 1.1rem;
+    color: #00ffff;
+    margin-bottom: 10px;
+}
+
+.home-intro {
+    font-size: 0.6rem;
+    color: #aaa;
+    margin-bottom: 18px;
+}
+
+.home-text h3 {
+    font-size: 0.75rem;
+    color: #ff00ff;
+    margin-bottom: 10px;
+}
+
+.facts {
+    list-style: none;
+    margin-bottom: 18px;
+}
+
+.facts li {
+    font-size: 0.6rem;
+    color: #d0d0d0;
+    padding-left: 16px;
+    position: relative;
+    margin-bottom: 6px;
+}
+
+.facts li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #00ffff;
+}
+
+.inline-link {
+    color: #00ffff;
+    text-decoration: underline;
+}
+
+.inline-link:hover {
+    color: #ff00ff;
+}
+
+.accent-cyan {
+    color: #00ffff;
+}
+
+.accent-red {
+    color: #ff4b4b;
+}
+
+.home-status-bar {
+    border-top: 1px solid #333;
+    padding-top: 10px;
+    font-size: 0.55rem;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    color: #888;
+}
+
+.status-label {
+    color: #ff00ff;
+}
+
+.status-text {
+    color: #888;
+}
+
+/* github page */
+.hero {
+    text-align: center;
+    margin-bottom: 40px;
+    padding: 30px;
+    background: rgba(0, 0, 0, 0.5);
+    border: 2px solid #333;
+}
+
+.hero h1 {
+    color: #00ffff;
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #aaa;
+    font-size: 0.6rem;
+    margin-bottom: 20px;
+}
+
+.refresh-btn {
+    background: transparent;
+    color: #ff00ff;
+    border: 2px solid #ff00ff;
+    padding: 10px 20px;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 0.5rem;
+    cursor: pointer;
+}
+
+.refresh-btn:hover {
+    background: #ff00ff;
+    color: #000;
+}
+
+.loading {
+    text-align: center;
+    color: #ff00ff;
+    font-size: 0.8rem;
+    padding: 30px;
+}
+
+.error {
+    background: rgba(255, 0, 0, 0.2);
+    border: 2px solid #ff0000;
+    color: #ff4444;
+    padding: 20px;
+    text-align: center;
+    font-size: 0.7rem;
+}
+
+/* repos */
+.repos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.repo-card {
+    background: rgba(20, 20, 30, 0.8);
+    border: 2px solid #333;
+    padding: 20px;
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.repo-card:hover {
+    border-color: #00ffff;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 255, 255, 0.2);
+}
+
+.repo-card h3 {
+    color: #00ffff;
+    font-size: 0.75rem;
+    margin-bottom: 10px;
+    word-break: break-word;
+}
+
+.repo-card p {
+    color: #aaa;
+    font-size: 0.55rem;
+    margin-bottom: 15px;
+    line-height: 1.6;
+    min-height: 40px;
+}
+
+.repo-meta {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    font-size: 0.55rem;
+}
+
+.language {
+    background: rgba(255, 0, 255, 0.3);
+    color: #ff00ff;
+    padding: 5px 10px;
+    border: 1px solid #ff00ff;
+}
+
+/* skills page */
+.about-content {
+    background: rgba(20, 20, 30, 0.8);
+    border: 2px solid #333;
+    padding: 30px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.about-content h2 {
+    color: #00ffff;
+    font-size: 1rem;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.about-content h3 {
+    color: #ff00ff;
+    font-size: 0.7rem;
+    margin: 25px 0 15px 0;
+}
+
+.about-content ul {
+    list-style: none;
+    padding-left: 10px;
+}
+
+.about-content li {
+    color: #e0d7d7;
+    font-size: 0.6rem;
+    padding: 8px 0;
+    padding-left: 20px;
+    position: relative;
+}
+
+.about-content li::before {
+    content: ">";
+    position: absolute;
+    left: 0;
+    color: #00ffff;
+}
+
+footer {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    padding: 30px 20px;
+    border-top: 2px solid #333;
+    margin-top: 20px;
+}
+
+footer p {
+    color: #666;
+    font-size: 0.5rem;
+}
+footer a {
+    color: #666;
+}
+footer a:hover {
+    color: #00ffff;
+}
+
+/* stats box */
+.info-box {
+    background: rgba(0, 0, 0, 0.6);
+    border: 2px solid #333;
+    padding: 25px;
+    margin-top: 40px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.7);
+}
+
+.info-box h2 {
+    color: #00ffff;
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+
+.info-box p {
+    font-size: 0.7rem;
+    color: #cccccc;
+    margin: 6px 0;
+}
+
+.bar.glow {
+    color: #00f0ff;
+    text-shadow: 0 0 6px #00eaff, 0 0 12px #00eaff;
+}
+
+.status-tag {
+    margin-top: 12px;
+    color: #00ffcc;
+    font-size: 0.65rem;
+}
+
+.repos-search {
+    width: 100%;
+    padding: 15px 20px;
+    margin-bottom: 25px;
+    background: rgba(20, 20, 30, 0.8);
+    border: 2px solid #333;
+    color: #00ffff;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 0.6rem;
+    outline: none;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+    transition: all 0.3s ease;
+}
+
+.repos-search::placeholder {
+    color: #666;
+    opacity: 1;
+}
+
+.repos-search:focus {
+    border-color: #00ffff;
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+    background: rgba(20, 20, 30, 0.95);
+}
+
+.repos-search:hover {
+    border-color: #ff00ff;
+}
+
+/* mobile stuff */
+@media (max-width: 700px) {
+    .title {
+        font-size: 1.8rem;
+    }
+    .home-card {
+        flex-direction: column;
+        align-items: center;
+    }
+    .home-text h2 {
+        text-align: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .nav-links {
+        gap: 10px;
+    }
+    .nav-link {
+        font-size: 0.55rem;
+        padding: 8px 12px;
+    }
+    .hero h1 {
+        font-size: 0.9rem;
+    }
+    .repos-grid {
+        grid-template-columns: 1fr;
+    }
+}

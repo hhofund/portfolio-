@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DANAR - GitHub Repos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="title">DANAR</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">HOME</a></li>
+        <li><a href="github.html" class="nav-link active">GITHUB</a></li>
+        <li><a href="skills.html" class="nav-link">SKILLS</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>MY GITHUB REPOS</h1>
+      <p>click any repo to view it on github.</p>
+      <button id="refresh-btn" class="refresh-btn">REFRESH REPOS</button>
+    </section>
+    <div id="repos-loading" class="loading">LOADING REPOS...</div>
+    <div id="repos-error"></div>
+    <div id="repos-container" class="repos-grid"></div>
+  </main>
+  <footer>
+    <p>(c) 2025 DANAR. All Rights Reserved.</p>
+    <p><a href="mailto:mv.dano2004@gmail.com">contact me</a></p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

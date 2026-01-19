@@ -1,0 +1,48 @@
+## READ
+Jag tog inspiration från olika portfoliosidor, och jag har alltid velat ha en egen. Jag inspirerades särskilt av två webbplatser som jag har gillat länge, redan innan jag började på den här utbildningen.
+
+Jag tycker om pixelstil och retrospel, och därför valde jag den här typen av typsnitt. Det ger en nostalgisk känsla enligt mig.
+Här nedanför har jag listat vad jag har använt och vilken funktionalitet som finns på webbplatsen.
+
+## API
+Jag använder GitHubs öppna API för att hämta repositories för mitt github konto.
+Anropet görs med fetch i script.js mot:
+
+https://api.github.com/users/hhofund/repos?sort=stars&direction=desc&per_page=20
+
+## Funktioner
+Hämtar repo-data från GitHub med fetch.
+Visar namn, beskrivning och språk för varje repo i kort.
+En knapp på GitHub-sidan som hämtar / laddar om datan (click-event).
+En klickbar status-text på startsidan som växlar mellan olika lägen (click-event).
+Webbplatsen har flera sidor: index.html, github.html och skills.html.
+
+## Inspiration
+Jag har hämtat ideer från:
+- personliga portfoliosidor
+- retro / pixel-inspirerad stil
+- sidor som t.ex dimden.dev och buche.dev när det gäller känsla och layout
+
+https://dimden.dev/
+https://buche.dev/?node=Home&room=LivingRoom
+
+## Bilder
+Profilbilden kommer från den här GIF:
+
+https://media4.giphy.com/media/OkoScrMcY324r1j1HZ/source.gif
+
+## Struktur
+index.html – startsida
+github.html – GitHub-repos
+skills.html – skills-sida
+js/script.js – JavaScript för GitHub-API och DOM
+js/home.js – JavaScript för startsidan
+style.css – styling
+img/ – bilder
+
+## Källor / referenser
+https://youtu.be/-kFyPaHNgXo?si=-OEDCmQrwiiysXAA
+https://dimden.dev/
+https://buche.dev/?node=Home&room=LivingRoom
+https://media4.giphy.com/media/OkoScrMcY324r1j1HZ/source.gif
+https://docs.github.com/en/rest/repos/repos?apiVersion=2022-11-28
